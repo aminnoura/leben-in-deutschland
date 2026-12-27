@@ -1,0 +1,34 @@
+# Keep the key patterns in sync with .easignore.
+
+# Photos that can't be redistributed (see NOTICE.md)
+private-images/
+
+# Keys and credentials: never commit
+credentials/
+credentials.json
+*firebase-adminsdk*.json
+leben-[0-9]*.json
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+.env*
+!.env.example
+
+# Generated files
+node_modules/
+.expo/
+dist/
+web-build/
+ios/
+android/
+expo-env.d.ts
+npm-debug.*
+*.orig.*
+*.aab
+*.apk
+*.ipa
+.DS_Store
